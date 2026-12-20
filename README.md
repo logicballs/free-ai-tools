@@ -1410,6 +1410,7 @@
 - [AI REST API Generator](https://logicballs.com/tools/rest-api-generator): Create robust REST APIs effortlessly with our AI-driven tool tailored for Software Development.
 - [AI State Management Designer](https://logicballs.com/tools/state-management-designer): Efficiently design state management for your applications with our AI-powered tool.
 - [AI Websocket Service Generator](https://logicballs.com/tools/websocket-service-generator): Generate websocket services effortlessly with our tool tailored for Software Development.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Software Quality Assurance
 
